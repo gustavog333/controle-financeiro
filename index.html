@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle Financeiro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Meu Controle Financeiro</h1>
+
+        <div class="cards-container">
+            <div class="card saldo">
+                <h2>Saldo</h2>
+                <p id="saldo">R$ 0,00</p>
+            </div>
+            <div class="card receitas">
+                <h2>Receitas</h2>
+                <p id="receitas">R$ 0,00</p>
+            </div>
+            <div class="card despesas">
+                <h2>Despesas</h2>
+                <p id="despesas">R$ 0,00</p>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <h2>Nova movimentação</h2>
+            <div class="inputs-inline">
+                <input type="text" id="descricao" placeholder="Descrição (ex: Salário)">
+                <input type="number" id="valor" placeholder="Valor (ex: 150)">
+                <select id="tipo">
+                    <option value="receita">Receita</option>
+                    <option value="despesa">Despesa</option>
+                </select>
+                <button id="botaoAdicionar">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="lista-container">
+            <h2>Movimentações</h2>
+            <ul id="listaMovimentacoes"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
